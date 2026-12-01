@@ -80,4 +80,8 @@ El mantenimiento también incluye corregir detalles de uso, actualizar dependenc
 
 ---
 
-Desarrollo y mantenimiento a cargo de [Emanuel Duarte · EM4NU3L69dll](https://github.com/em4nu3i69dll). [Portafolio](https://em4nu3l69dll.dev).
+Desarrollo y mantenimiento a cargo de [Emanuel Nazareno Duarte (EM4NU3L69dll) · EM4NU3L69dll](https://github.com/em4nu3i69dll). [Portafolio](https://em4nu3l69dll.dev).
+
+## Autoría y derechos
+
+Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Todos los derechos reservados. [Alcance y condiciones](../AUTORIA.md).
